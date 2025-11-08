@@ -1,3 +1,5 @@
+![Free  Meal, Waiter Background Images, Restaurant Photo Background PNG and Vectors](https://github.com/user-attachments/assets/84fff4a5-6847-4151-8229-dc8818ec6573)
+
 A quarter's worth of orders from a fictitious restaurant serving international cuisine, including the date and time of each order, the items ordered, and additional details on the type, name and price of the items. Below is my exploration and analysis of the dataset -
 
 # MENU ITEMS EXPLORATION
